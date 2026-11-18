@@ -1,0 +1,8 @@
+*.class
+*.log
+*.sqlite
+.jgrasp_socket*
+bin/
+out/
+.idea/
+*.iml
